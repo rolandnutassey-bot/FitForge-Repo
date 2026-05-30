@@ -126,4 +126,217 @@
   table {
     font-size: 12px;
   }
+
+  /* Essentials page */
+  .essential {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .essential-text h1 {
+    font-size: 1.6rem;
+    margin-left: 0;
+  }
+
+  .essential-btn {
+    width: 60%;
+    margin-left: 0;
+  }
+
+  .offers {
+    grid-template-columns: 1fr;
+  }
+
+  .offer-card h1 {
+    font-size: 2rem;
+  }
+
+  .offer-btn {
+    width: 60%;
+    margin-left: 0;
+  }
+
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-card {
+    width: 90%;
+  }
+
+  /* Supplements page */
+  .hero {
+    padding: 100px 15px;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .shop {
+    width: 40%;
+  }
+
+  .selector {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .selector input {
+    width: 90%;
+  }
+
+  .selector select,
+  .selector button {
+    width: 90%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featured button {
+    width: 50%;
+  }
+
+  /* Tutorials page */
+  .tutorial-hero {
+    padding: 100px 15px;
+  }
+
+  .tutorial-hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .filter-bar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .filter-bar input {
+    width: 90%;
+  }
+
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* User Registration page */
+  .user-hero {
+    padding: 100px 15px;
+  }
+
+  .user-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .form-section {
+    padding: 15px;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .checkbox {
+    margin-right: 0;
+  }
+
+  .checkbox input {
+    margin-left: 0;
+  }
+
+  /* Blog slider */
+  .blog-slider {
+    flex-wrap: wrap;
+  }
+
+  .blog-card {
+    min-width: 90%;
+    max-width: 90%;
+  }
+
+  /* Schedule */
+  .view-more button {
+    width: 50%;
+  }
+
+  .footer-column h4 {
+    margin-left: 0;
+  }
+}
+
+/* ============================= */
+/* Tablet breakpoint */
+/* ============================= */
+@media only screen and (min-width: 431px) and (max-width: 768px) {
+
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px;
+  }
+
+  .login-btn {
+    width: auto;
+    margin: 5px 10px;
+    margin-left: 0;
+  }
+
+  .essential {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+
+  .essential-text h1 {
+    margin-left: 0;
+  }
+
+  .essential-btn {
+    margin-left: 0;
+  }
+
+  .offers {
+    grid-template-columns: 1fr;
+  }
+
+  .products {
+    justify-content: center;
+  }
+
+  .product-card {
+    width: 200px;
+  }
+
+  .selector {
+    flex-wrap: wrap;
+  }
+
+  .selector input {
+    width: 60%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .filter-bar {
+    flex-wrap: wrap;
+  }
+
+  .blog-card {
+    min-width: 250px;
+    max-width: 250px;
+  }
+
+  .view-more button {
+    width: 30%;
+  }
+
+  .featured button {
+    width: 30%;
+  }
 }

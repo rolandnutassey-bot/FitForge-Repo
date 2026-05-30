@@ -31,7 +31,6 @@ nav {
 
 nav ul {
   display: flex;
-  border-left: -40px;
   list-style: none;
   justify-content: space-evenly;
   position: relative;
@@ -255,6 +254,10 @@ input {
   color: yellow;
 }
 
+.program .emoji {
+  font-size: 5rem;
+}
+
 .about-us {
   width: 98%;
   height: 100vh;
@@ -359,6 +362,12 @@ input {
   padding-bottom: 20px;
   text-align: left;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
 }
 
 .blog-card img {
@@ -666,6 +675,14 @@ tbody tr:nth-child(odd) {
 
 .plan.highlight {
   background: red;
+}
+
+.plan h3 {
+  text-decoration: overline;
+}
+
+.plan .price {
+  font-size: 3rem;
 }
 
 .plan:hover {
@@ -997,7 +1014,7 @@ footer {
 
 .bottom-links a {
   color: #aaa;
-  font-size: 0.85essm;
+  font-size: 0.85em;
   text-decoration: none;
 }
 
@@ -1091,8 +1108,16 @@ footer {
   border-radius: 6px;
 }
 
+.category-grid div {
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  border-radius: 6px;
+}
+
 .category-grid div:hover {
   background-color: red;
+  color: white;
+  transform: scale(1.05);
 }
 
 
@@ -1131,8 +1156,15 @@ footer {
   border: 1px solid transparent;
   padding: 15px;
   background: #e7e3e3;
-
   text-align: center;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
 .product p {
@@ -1218,12 +1250,22 @@ footer {
   max-width: 100%;
 }
 
+.offer-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
 .offer-btn {
   margin-left: 5%;
   width: 30%;
   padding: 10px;
   background: #c9ff00;
-  ;
   border: none;
   cursor: pointer;
   font-weight: bold;
@@ -1260,7 +1302,12 @@ p {
   text-align: center;
   background: #fff;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
-  margin-left: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .product-image {
@@ -1493,6 +1540,12 @@ body {
   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
   padding: 15px;
   text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 .video-card iframe,
